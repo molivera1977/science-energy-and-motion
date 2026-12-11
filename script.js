@@ -28,6 +28,10 @@
 ═══════════════════════════════════════════════════════════════ */
 
 /* ── CONFIG ─────────────────────────────────────────── */
+// A refresh opens at the top of the page (Marcos 12/10, a picture of a refreshed page cut off at the top: "when i
+// refresh, why is it starting there … im referring to the spot on the page"; 12/11 "Yes, all 38"). Chrome otherwise
+// puts a refreshed page back near where it was scrolled.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 const STORAGE_KEY  = 'sci_energymotion_session_v1';
 const SCORES_KEY   = 'sci_energymotion_scores_v1';
 const SESSION_ID_KEY = 'sci_energymotion_session_id_v1';
